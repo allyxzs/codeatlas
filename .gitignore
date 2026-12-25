@@ -1,0 +1,6 @@
+/target/
+/node_modules/
+/dist/
+*.atlas.html
+*.atlas.json
+.DS_Store
