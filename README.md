@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="docs/media/logo.webp" width="116" alt="CodeAtlas folded map logo">
+  <img src="docs/media/codeatlas-logo.jpg" width="420" alt="CodeAtlas logo">
 </p>
 <h1 align="center">CodeAtlas</h1>
 <p align="center"><strong>Find your way through an unfamiliar repository.</strong><br>
